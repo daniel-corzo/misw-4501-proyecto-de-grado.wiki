@@ -1,4 +1,5 @@
-## Proyecto Final
+# TravelHub
+
 ### Integrantes
 
 | Nombre          | Correo                      |
