@@ -32,7 +32,7 @@ Frecuencia de las reuniones: 2 reuniones por semana
 
 ## Gestión de las tareas
 
-Se llevará un registro de las tareas por hacer, al igual que sus estados, usando los tableros de GitLabHub. Cada integrante del equipo va tomando una tarea y se velará por una repartición equitativa de las mismas.
+Se llevará un registro de las tareas por hacer, al igual que sus estados, usando los tableros de GitHub. Cada integrante del equipo va tomando una tarea y se velará por una repartición equitativa de las mismas.
 
 ## Workflows
 
