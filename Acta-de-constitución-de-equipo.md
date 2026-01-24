@@ -1,11 +1,11 @@
 ## Integrantes
 
-| Nombre          | Correo                      |
-|-----------------|-----------------------------|
-| Andrés Donoso   | af.donoso@uniandes.edu.co   |
-| Daniel Corzo    | d.corzos@uniandes.edu.co    |
-| Germán Martínez | gd.martinez@uniandes.edu.co |
-| Juan Avelino    | ja.avelino@uniandes.edu.co  |
+| Nombre          | Correo                      | Responsabilidad             |
+|-----------------|-----------------------------|-----------------------------|
+| Andrés Donoso   | af.donoso@uniandes.edu.co   | Desarrollador               |
+| Daniel Corzo    | d.corzos@uniandes.edu.co    | Desarrollador               |
+| Germán Martínez | gd.martinez@uniandes.edu.co | Líder de equipo             |
+| Juan Avelino    | ja.avelino@uniandes.edu.co  | Scrum master                |
 
 ## Acuerdos
 1. Entrar a las reuniones programadas a tiempo (máximo 5 minutos tarde).
