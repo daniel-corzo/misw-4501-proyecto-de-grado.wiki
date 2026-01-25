@@ -12,5 +12,8 @@
 ## Acta de constitución de equipo
 [Acta de constitución de equipo](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Acta-de-constituci%C3%B3n-de-equipo)
 
+## Acta de constitución del proyecto
+[Acta de constitución del proyecto](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Acta-de-constituci%C3%B3n-de-proyecto)
+
 ## User story map
 [User story map](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/User-story-map)
