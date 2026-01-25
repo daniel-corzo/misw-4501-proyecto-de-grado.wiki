@@ -1,5 +1,4 @@
-# Proyecto Final
-## TravelHub
+# Proyecto Final - TravelHub
 
 ### Integrantes
 
@@ -12,3 +11,6 @@
 
 ## Acta de constitución de equipo
 [Acta de constitución de equipo](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Acta-de-constituci%C3%B3n-de-equipo)
+
+## User story map
+[User story map](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/User-story-map)
