@@ -1,1 +1,1 @@
-[Miro](https://miro.com/app/board/uXjVGLEQ0Rs=/?moveToWidget=3458764656795847001&cot=14)
+[Miro](https://miro.com/app/board/uXjVGLEQ0Rs=/?share_link_id=326587985997)
