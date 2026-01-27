@@ -17,7 +17,7 @@
 * Escalabilidad y carga:  soportar picos estacionales de hasta 800 transacciones por minuto (TPM) y aproximadamente 3,600 usuarios por minuto en total
 * Disponibilidad y resiliencia:
 1. Disponibilidad mensual de al menos 99-95%
-2. Redundancia geográfica: replicación activo-activo en mínimo dos regiones.
+2. Redundancia geográfica: replicación activo-activo en mínimo dos regiones
 3. Recuperación ante desastres: RTO ≤ 15 minutos y RPO ≤ 5 minutos
 * Seguridad de datos:
 1. Cifrado TLS 1.2+ en tránsito y AES-256 en reposo
