@@ -19,3 +19,14 @@
 
 ### User story map
 [User story map](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/User-story-map)
+
+## Semana 2
+
+### Restricciones del proyecto
+
+### Requisitos de calidad de alto nivel
+
+### Visión de arquitectura
+
+### Alcance de proyecto
+
