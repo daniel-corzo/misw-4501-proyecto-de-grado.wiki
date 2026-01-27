@@ -34,3 +34,5 @@
 ### Alcance de proyecto
 [Alcance de proyecto](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Alcance-de-proyecto)
 
+### Cálculo de velocidad
+[Cálculo de velocidad](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Cálculo-de-velocidad)
