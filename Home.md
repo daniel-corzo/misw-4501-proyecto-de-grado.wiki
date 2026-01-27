@@ -23,6 +23,7 @@
 ## Semana 2
 
 ### Restricciones del proyecto
+[Restricciones](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Restricciones-del-proyecto)
 
 ### Requisitos de calidad de alto nivel
 
