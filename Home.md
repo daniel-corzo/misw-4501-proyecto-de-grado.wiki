@@ -26,8 +26,11 @@
 [Restricciones](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Restricciones-del-proyecto)
 
 ### Requisitos de calidad de alto nivel
+[Requisitos de calidad de alto nivel](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Requisitos-de-calidad-de-alto-nivel)
 
 ### Visión de arquitectura
+[Visión de arquitectura](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Visión-de-arquitectura)
 
 ### Alcance de proyecto
+[Alcance de proyecto](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Alcance-de-proyecto)
 
