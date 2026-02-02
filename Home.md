@@ -29,7 +29,7 @@
 [Alcance de proyecto](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Alcance-de-proyecto)
 
 ### Objetivos, restricciones, requisitos de calidad y Visión de Arquitectura
-[Objetivos, restricciones, requisitos de calidad y Visión de Arquitectura](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Objetivos,-restricciones-y-requisitos-de-calidad)
+[Objetivos, restricciones, requisitos de calidad y Visión de Arquitectura](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Objetivos,-restricciones,-requisitos-de-calidad-y-Visi%C3%B3n-de-Arquitectura)
 
 ### Estrategia de pruebas
 [Estrategia de pruebas](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Estrategia-de-pruebas)
