@@ -20,6 +20,9 @@
 ### User story map
 [User story map](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/User-story-map)
 
+### Video
+[Video](https://voicethread.com/myvoice/thread/32754355)
+
 ## Semana 2
 
 ### Alcance de proyecto
@@ -28,11 +31,13 @@
 ### Objetivos, restricciones y requisitos de calidad
 [Objetivos, restricciones y requisitos de calidad](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Objetivos,-restricciones-y-requisitos-de-calidad)
 
-### Requisitos de calidad de alto nivel
-[Requisitos de calidad de alto nivel](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Requisitos-de-calidad-de-alto-nivel)
+### Estrategia de pruebas
+[Estrategia de pruebas](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Estrategia-de-pruebas)
 
 ### Visión de arquitectura
 [Visión de arquitectura](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Visión-de-arquitectura)
 
 ### Cálculo de velocidad
 [Cálculo de velocidad](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Cálculo-de-velocidad)
+
+### Video
