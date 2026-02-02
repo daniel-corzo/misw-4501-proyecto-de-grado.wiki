@@ -22,7 +22,10 @@
 
 ## Semana 2
 
-### Restricciones del proyecto
+### Alcance de proyecto
+[Alcance de proyecto](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Alcance-de-proyecto)
+
+### Objetivos, restricciones y requisitos de calidad.
 [Restricciones](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Restricciones-del-proyecto)
 
 ### Requisitos de calidad de alto nivel
@@ -30,9 +33,6 @@
 
 ### Visión de arquitectura
 [Visión de arquitectura](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Visión-de-arquitectura)
-
-### Alcance de proyecto
-[Alcance de proyecto](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Alcance-de-proyecto)
 
 ### Cálculo de velocidad
 [Cálculo de velocidad](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Cálculo-de-velocidad)
