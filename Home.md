@@ -38,3 +38,4 @@
 [Cálculo de velocidad](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Cálculo-de-velocidad)
 
 ### Video
+[Video](https://voicethread.com/myvoice/thread/32803823)
