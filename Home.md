@@ -25,8 +25,8 @@
 ### Alcance de proyecto
 [Alcance de proyecto](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Alcance-de-proyecto)
 
-### Objetivos, restricciones y requisitos de calidad.
-[Restricciones](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Restricciones-del-proyecto)
+### Objetivos, restricciones y requisitos de calidad
+[Objetivos, restricciones y requisitos de calidad](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Restricciones-del-proyecto)
 
 ### Requisitos de calidad de alto nivel
 [Requisitos de calidad de alto nivel](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Requisitos-de-calidad-de-alto-nivel)
