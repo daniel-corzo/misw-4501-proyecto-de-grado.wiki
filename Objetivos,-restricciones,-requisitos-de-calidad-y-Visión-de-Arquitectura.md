@@ -1,4 +1,5 @@
-# Hoja de trabajo
+# Documento
+[Visión de arquitectura](https://github.com/user-attachments/files/24999835/Vision.de.arquitectura.pdf)
 
 # Tablero
 
