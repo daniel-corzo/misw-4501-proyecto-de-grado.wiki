@@ -1,5 +1,5 @@
 # Documento
-[Visión de arquitectura](https://github.com/user-attachments/files/24999835/Vision.de.arquitectura.pdf)
+[Objetivos, restricciones, requisitos de calidad y Visión de arquitectura](https://github.com/user-attachments/files/24999835/Vision.de.arquitectura.pdf)
 
 # Tablero
 
