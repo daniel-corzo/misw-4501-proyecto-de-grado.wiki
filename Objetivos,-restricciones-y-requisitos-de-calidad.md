@@ -6,7 +6,7 @@
 # Tecnologías a usar
 * AWS: despliegues y pipelines
 * Móvil - front: iOS
-* Web - front: React
+* Web - front: Angular
 * Backend: Python
 
 # Restricciones de negocio
