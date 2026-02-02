@@ -3,7 +3,9 @@
 # Tablero
 
 [Tablero principal](https://github.com/users/daniel-corzo/projects/3/views/1)
+
 [Tablero arquitectura](https://github.com/users/daniel-corzo/projects/3/views/7)
+
 [Tablero seguimiento](https://github.com/users/daniel-corzo/projects/3/views/8)
 
 # Tecnologías a usar
