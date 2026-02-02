@@ -1,3 +1,8 @@
+# Hoja de trabajo
+
+# Tablero
+[Tablero](https://github.com/users/daniel-corzo/projects/3/views/1)
+
 # Restricciones de negocio
 
 * **Recursos humanos**: máximo 4 personas para fase de arquitectura y desarrollo.
