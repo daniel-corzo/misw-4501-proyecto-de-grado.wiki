@@ -2,9 +2,13 @@
 
 [Historias de usuario funcionales vista 2](https://github.com/users/daniel-corzo/projects/3/views/1)
 
-[Historias de usuario arquitectura vista 2](https://github.com/users/daniel-corzo/projects/3/views/7)
+[Historias de usuario arquitectura](https://github.com/users/daniel-corzo/projects/3/views/7)
 
-### 
+### Priorización
+
+<img width="1701" height="1070" alt="image" src="https://github.com/user-attachments/assets/0684d52e-3f67-40b9-8844-2d2152680b52" />
+
+[Backlog priorizado](https://github.com/users/daniel-corzo/projects/3/views/1)
 
 ### Capacidad del grupo
 
