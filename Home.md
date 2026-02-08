@@ -52,7 +52,7 @@
 [Estrategia de pruebas semana 3](link documento)
 
 ### Frameworks y ambientes
-[Frameworks y ambientes](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Cálculo-de-velocidad)
+[Frameworks y ambientes](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Frameworks-y-ambientes)
 
 ### Plan de trabajo y tablero
 - [Tablero](https://github.com/users/daniel-corzo/projects/3/views/1)
