@@ -46,7 +46,7 @@
 [Escenarios de calidad semana 3](link documento)
 
 ### Historias de usuario
-[Historias de usuario](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Estrategia-de-pruebas)
+[Historias de usuario](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Historias-de-usuario)
 
 ### Estrategia de pruebas semana 3
 [Estrategia de pruebas semana 3](link documento)
