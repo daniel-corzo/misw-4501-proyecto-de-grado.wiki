@@ -43,13 +43,13 @@
 ## Semana 3
 
 ### Escenarios de calidad semana 3
-[Escenarios de calidad semana 3](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Objetivos,-restricciones,-requisitos-de-calidad-y-Visi%C3%B3n-de-Arquitectura)
+[Escenarios de calidad semana 3](link documento)
 
 ### Historias de usuario
 [Historias de usuario](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Estrategia-de-pruebas)
 
 ### Estrategia de pruebas semana 3
-[Estrategia de pruebas semana 3](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Cálculo-de-velocidad)
+[Estrategia de pruebas semana 3](link documento)
 
 ### Frameworks y ambientes
 [Frameworks y ambientes](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Cálculo-de-velocidad)
