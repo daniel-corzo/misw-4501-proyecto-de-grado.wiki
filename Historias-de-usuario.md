@@ -6,11 +6,9 @@
 
 ### Priorización
 
-[Priorización](https://miro.com/app/board/uXjVGLEQ0Rs=/?moveToWidget=3458764658854382893&cot=14)
-
+[Priorización Miro](https://miro.com/app/board/uXjVGLEQ0Rs=/?moveToWidget=3458764658854382893&cot=14)
 
 <img width="1701" height="800" alt="image" src="https://github.com/user-attachments/assets/0684d52e-3f67-40b9-8844-2d2152680b52" />
-
 
 [Backlog priorizado](https://github.com/users/daniel-corzo/projects/3/views/1)
 
