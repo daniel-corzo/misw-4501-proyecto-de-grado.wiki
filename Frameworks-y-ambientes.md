@@ -13,4 +13,5 @@ Cloud, Infraestructura & CI/CD | • Cloud: AWS <br> • IaC: Terraform <br> •
 # Ambientes de despliegue
 
 Nombre | Propósito | Pruebas
+-- | -- | --
 Demo MVP | Ambiente unificado para la validación continua y la demostración final a los inversionistas. Aquí convergen la ejecución de pruebas automatizadas post-despliegue y la operación funcional del sistema para los usuarios de prueba. | En este ambiente se realizarán todas las pruebas descritas en la estrategia de pruebas del proyecto.
