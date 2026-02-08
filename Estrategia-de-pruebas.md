@@ -1,3 +1,3 @@
 ### Estrategia de pruebas
 
-[Estrategia pruebas](https://github.com/user-attachments/files/24999522/Estrategia.pruebas.pdf)
+[estrategia-pruebas.pdf](https://github.com/user-attachments/files/25170973/estrategia-pruebas.pdf)
