@@ -58,7 +58,7 @@
 ### Plan de trabajo y tablero
 - [Tablero](https://github.com/users/daniel-corzo/projects/3/views/1)
 - [Plan de trabajo](https://github.com/users/daniel-corzo/projects/3/views/8)
-- [HUs](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues?q=is%3Aissue%20state%3Aopen%20label%3AHU%20label%3Astory)
+- [HUs priorizadas](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues?q=is%3Aissue%20state%3Aopen%20label%3AHU%20label%3Astory)
 
 ### Video
 [Video](https://voicethread.com/myvoice/thread/)
