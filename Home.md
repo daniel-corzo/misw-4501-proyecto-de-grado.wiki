@@ -32,7 +32,7 @@
 [Objetivos, restricciones, requisitos de calidad y Visión de Arquitectura](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Objetivos,-restricciones,-requisitos-de-calidad-y-Visi%C3%B3n-de-Arquitectura)
 
 ### Estrategia de pruebas
-[Estrategia de pruebas](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Estrategia-de-pruebas)
+[Estrategia de pruebas semana 2](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Estrategia-de-pruebas-semana-2)
 
 ### Cálculo de velocidad
 [Cálculo de velocidad](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Cálculo-de-velocidad)
