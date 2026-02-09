@@ -43,7 +43,8 @@
 ## Semana 3
 
 ### Escenarios de calidad semana 3
-[Escenarios de calidad semana 3](link documento)
+[Escenarios de calidad semana 3](https://github.com/user-attachments/files/25171390/Escenarios.de.calidad.pdf)
+
 
 ### Historias de usuario
 [Historias de usuario](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Historias-de-usuario)
