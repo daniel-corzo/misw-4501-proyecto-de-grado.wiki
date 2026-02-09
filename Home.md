@@ -49,7 +49,8 @@
 [Historias de usuario](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Historias-de-usuario)
 
 ### Estrategia de pruebas semana 3
-[Estrategia de pruebas semana 3](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Estrategia-de-pruebas)
+[Estrategia de pruebas semana 3](https://github.com/user-attachments/files/25171243/Estrategia.pruebas.pdf)
+
 
 ### Frameworks y ambientes
 [Frameworks y ambientes](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Frameworks-y-ambientes)
