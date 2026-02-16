@@ -62,3 +62,21 @@
 
 ### Video
 [Video](https://voicethread.com/myvoice/thread/32844657)
+
+## Semana 4
+
+### Hoja de trabajo con modelos, diseño detallado y experimentos
+[Hoja de trabajo](https://github.com/user-attachments/files/25330587/Hoja.de.trabajo.pdf)
+
+
+### Estrategia de pruebas refinada
+[Estrategia de pruebas refinada](https://github.com/user-attachments/files/25330578/Estrategia.de.pruebas.pdf)
+
+
+### Plan de trabajo y tablero
+- [Tablero Arquitectura](https://github.com/users/daniel-corzo/projects/3/views/1)
+- [Plan de trabajo](https://github.com/users/daniel-corzo/projects/3/views/8)
+- [HUs priorizadas](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues?q=is%3Aissue%20state%3Aopen%20label%3AHU%20label%3Astory)
+
+### Video
+[Video](https://voicethread.com/myvoice/thread/)
