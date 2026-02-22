@@ -80,3 +80,19 @@
 
 ### Video
 [Video](https://voicethread.com/myvoice/thread/32898820)
+
+## Semana 5
+
+### Hoja de trabajo con modelos, diseño detallado y experimentos - Semana 5
+[Documento de arquitectura](https://github.com/user-attachments/files/25473473/Diseno.de.experimentos.semana.5.pdf)
+
+### Estrategia de pruebas refinada - Semana 5
+[Estrategia de pruebas semana 5](https://github.com/user-attachments/files/25473468/Estrategia.de.pruebas.semana.5.pdf)
+
+### Plan de trabajo y tablero
+- [Tablero Arquitectura](https://github.com/users/daniel-corzo/projects/3/views/1)
+- [Plan de trabajo](https://github.com/users/daniel-corzo/projects/3/views/8)
+- [HUs priorizadas](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues?q=is%3Aissue%20state%3Aopen%20label%3AHU%20label%3Astory)
+
+### Video
+[Video]()
