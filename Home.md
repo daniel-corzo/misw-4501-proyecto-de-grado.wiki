@@ -9,7 +9,8 @@
 | Germán Martínez | gd.martinez@uniandes.edu.co |
 | Juan Avelino    | ja.avelino@uniandes.edu.co  |
 
-## Semana 1
+<details>
+<summary>Semana 1</summary>
 
 ### Acta de constitución de equipo
 [Acta de constitución de equipo](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Acta-de-constituci%C3%B3n-de-equipo)
@@ -22,8 +23,10 @@
 
 ### Video
 [Video](https://voicethread.com/myvoice/thread/32754355)
+</details>
 
-## Semana 2
+<details>
+<summary>Semana 2</summary>
 
 ### Alcance de proyecto
 [Alcance de proyecto](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Alcance-de-proyecto)
@@ -39,8 +42,10 @@
 
 ### Video
 [Video](https://voicethread.com/myvoice/thread/32803823)
+</details>
 
-## Semana 3
+<details>
+<summary>Semana 3</summary>
 
 ### Escenarios de calidad semana 3
 [Escenarios de calidad semana 3](https://github.com/user-attachments/files/25171390/Escenarios.de.calidad.pdf)
@@ -62,8 +67,10 @@
 
 ### Video
 [Video](https://voicethread.com/myvoice/thread/32844657)
+</details>
 
-## Semana 4
+<details>
+<summary>Semana 4</summary>
 
 ### Hoja de trabajo con modelos, diseño detallado y experimentos
 [Hoja de trabajo](https://github.com/user-attachments/files/25330587/Hoja.de.trabajo.pdf)
@@ -80,8 +87,10 @@
 
 ### Video
 [Video](https://voicethread.com/myvoice/thread/32898820)
+</details>
 
-## Semana 5
+<details>
+<summary>Semana 5</summary>
 
 ### Hoja de trabajo con modelos, diseño detallado y experimentos - Semana 5
 [Documento de arquitectura](https://github.com/user-attachments/files/25473473/Diseno.de.experimentos.semana.5.pdf)
@@ -96,3 +105,24 @@
 
 ### Video
 [Video](https://voicethread.com/myvoice/thread/32929901)
+
+</details>
+
+## Semana 6
+
+Informe de avance de la ejecución de los experimentos de arquitectura sobre validación atributos de calidad
+> xxx
+
+Avance del prototipo (mockup) web/móvil. 
+> xxx
+
+Actualización del documento de arquitectura (si aplica)
+> xxx
+
+Actualización del plan de trabajo y tablero. 
+> - [Tablero Arquitectura](https://github.com/users/daniel-corzo/projects/3/views/1)
+> - [Plan de trabajo](https://github.com/users/daniel-corzo/projects/3/views/8)
+> - [HUs priorizadas](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues?q=is%3Aissue%20state%3Aopen%20label%3AHU%20label%3Astory)
+
+Video con evidencias
+> xxx
