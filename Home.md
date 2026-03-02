@@ -124,4 +124,4 @@ Actualización del plan de trabajo y tablero.
 > - [HUs priorizadas](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues?q=is%3Aissue%20state%3Aopen%20label%3AHU%20label%3Astory)
 
 Video con evidencias
-> xxx
+> [VoiceThread](https://voicethread.com/myvoice/thread/32992839)
