@@ -110,18 +110,18 @@
 
 ## Semana 6
 
-Informe de avance de la ejecución de los experimentos de arquitectura sobre validación atributos de calidad
+### Ejecución de experimentos y documento de arquitectura
 > [Resultados de experimentos.pdf](https://github.com/user-attachments/files/25669833/Resultados.de.experimentos.pdf)
 
-Avance del prototipo (mockup) web/móvil. 
+### Avance del prototipo (mockup) web/móvil. 
 > - [Sistema de diseño](https://www.figma.com/design/2b5Ujgr1Tl9JVvbVIjekvR/TravelHub?node-id=46-2&t=yJN9kNjpO3tIVZJC-1)
 > - [Móvil](https://www.figma.com/design/2b5Ujgr1Tl9JVvbVIjekvR/TravelHub?node-id=0-1&t=yJN9kNjpO3tIVZJC-1)
 > - [Web usuario y hotel](https://www.figma.com/design/2b5Ujgr1Tl9JVvbVIjekvR/TravelHub?node-id=1-3&t=yJN9kNjpO3tIVZJC-1)
 
-Actualización del plan de trabajo y tablero. 
+### Actualización del plan de trabajo y tablero. 
 > - [Tablero Arquitectura](https://github.com/users/daniel-corzo/projects/3/views/1)
 > - [Plan de trabajo](https://github.com/users/daniel-corzo/projects/3/views/8)
 > - [HUs priorizadas](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues?q=is%3Aissue%20state%3Aopen%20label%3AHU%20label%3Astory)
 
-Video con evidencias
+### Video con evidencias
 > [VoiceThread](https://voicethread.com/myvoice/thread/32992839)
