@@ -108,7 +108,8 @@
 
 </details>
 
-## Semana 6
+<details>
+<summary>Semana 6</summary>
 
 ### Ejecución de experimentos y documento de arquitectura
 > [Resultados de experimentos.pdf](https://github.com/user-attachments/files/25669833/Resultados.de.experimentos.pdf)
@@ -125,3 +126,24 @@
 
 ### Video con evidencias
 > [VoiceThread](https://voicethread.com/myvoice/thread/32992839)
+</details>
+
+
+## Semana 7
+
+### Versión final del prototipo
+
+### Resultados finales de experimentación
+> [Resultados de experimentos.pdf](https://github.com/user-attachments/files/25669833/Resultados.de.experimentos.pdf)
+
+### Modelos de arquitectura y diseño ajustados conforme a los resultados de experimentación
+
+### Versión inicial del plan de trabajo Proyecto Final 2
+
+### Plan de trabajo y tablero
+> - [Tablero Arquitectura](https://github.com/users/daniel-corzo/projects/3/views/1)
+> - [Plan de trabajo](https://github.com/users/daniel-corzo/projects/3/views/8)
+> - [HUs priorizadas](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues?q=is%3Aissue%20state%3Aopen%20label%3AHU%20label%3Astory)
+
+### Video con evidencias
+> [VoiceThread](https://voicethread.com/myvoice/thread/XXXXXXX)
