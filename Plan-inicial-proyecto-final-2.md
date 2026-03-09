@@ -21,6 +21,7 @@ Los puntos de historia definidos en el proyecto es de 114 Puntos de historia, se
 | [HU001: Crear cuenta de viajero en web](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/186) | 2 |
 | [HU020: Cerrar sesión viajero móvil](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/205) | 1 |
 | [HU031: Ver detalle de hospedaje móvil](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/216) | 2 |
+| **Total** | 32 |
 
 ## Sprint 2
 | Historia | PH |
@@ -43,6 +44,7 @@ Los puntos de historia definidos en el proyecto es de 114 Puntos de historia, se
 | [HU023: Consultar reservas activas móvil](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/208) | 2 |
 | [HU008: Ver detalle de una reserva web viajero](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/193) | 3 |
 | [HU025: Ver detalle de una reserva móvil](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/210) | 2 |
+| **Total** | 40 |
 
 ## Sprint 3
 | Historia | PH |
@@ -62,3 +64,4 @@ Los puntos de historia definidos en el proyecto es de 114 Puntos de historia, se
 | [HU035: Recibir notificaciones de cambios relevantes móvil](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/220) | 3 |
 | [HU036: Generar reporte de ingresos del hotel](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/221) | 3 |
 | [HU037: Generar reporte de ocupación del hotel](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/222) | 3 |
+| **Total** | 42 |
