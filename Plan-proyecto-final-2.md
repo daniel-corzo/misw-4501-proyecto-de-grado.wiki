@@ -1,8 +1,8 @@
 Los puntos de historia definidos en el proyecto es de 114 Puntos de historia, se tiene destinado ejecutar 47 historias de usuario en total. Dentro de cada HU se encuentra el detalle.
 
 - Sprint 1: 32 puntos de historia
-- Sprint 2: 35 puntos de historia 
-- Sprint 3: 47 puntos de historia
+- Sprint 2: 33 puntos de historia 
+- Sprint 3: 49 puntos de historia
 
 ## Sprint 1
 | Historia |  PH  |
@@ -41,12 +41,12 @@ Los puntos de historia definidos en el proyecto es de 114 Puntos de historia, se
 | [HU024: Ver historial de reservas móvil](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/209) | 3 |
 | [HU007: Ver historial de reservas web viajero](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/192) | 2 |
 | [HU006: Consultar reservas activas web viajero](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/191) | 2 |
-| [HU023: Consultar reservas activas móvil](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/208) | 2 |
-| **Total** | 40 |
+| **Total** | 33 |
 
 ## Sprint 3
 | Historia |  PH  |
 |----------|:----:|
+| [HU023: Consultar reservas activas móvil](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/208) | 2 |
 | [HU008: Ver detalle de una reserva web viajero](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/193) | 3 |
 | [HU025: Ver detalle de una reserva móvil](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/210) | 2 |
 | [HU032: Filtrar hospedajes móvil](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/217) | 3 |
@@ -64,4 +64,4 @@ Los puntos de historia definidos en el proyecto es de 114 Puntos de historia, se
 | [HU035: Recibir notificaciones de cambios relevantes móvil](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/220) | 3 |
 | [HU036: Generar reporte de ingresos del hotel](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/221) | 3 |
 | [HU037: Generar reporte de ocupación del hotel](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/222) | 3 |
-| **Total** | 47 |
+| **Total** | 49 |
