@@ -142,7 +142,7 @@
 > [Modelos y resultados](https://github.com/user-attachments/files/25830737/Resultados.de.experimentos.pdf)
 
 ### Versión inicial del plan de trabajo Proyecto Final 2
-> [Plan inicial Proyecto final 2](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Plan-inicial-proyecto-final-2)
+> [Plan inicial Proyecto final 2](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Plan-proyecto-final-2)
 
 ### Plan de trabajo y tablero
 > - [Tablero Arquitectura](https://github.com/users/daniel-corzo/projects/3/views/1)
