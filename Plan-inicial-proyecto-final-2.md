@@ -1,4 +1,4 @@
-Los puntos de historia definidos en el proyecto es de 114 Puntos de historia, se tiene destinado ejecutar 47 historias de usuario en total. 
+Los puntos de historia definidos en el proyecto es de 114 Puntos de historia, se tiene destinado ejecutar 47 historias de usuario en total. Dentro de cada HU se encuentra el detalle.
 
 - Sprint 1: 32 puntos de historia
 - Sprint 2: 40 puntos de historia 
