@@ -5,8 +5,8 @@ Los puntos de historia definidos en el proyecto es de 114 Puntos de historia, se
 - Sprint 3: 42 puntos de historia
 
 ## Sprint 1
-| Historia | PH |
-|----------|----|
+| Historia |  PH  |
+|----------|:----:|
 | [HU047: Crear cuenta de hotel en la plataforma](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/234) | 3 |
 | [HU018: Crear cuenta de viajero móvil](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/203) | 3 |
 | [HU060: Crear hospedaje](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/253) | 3 |
@@ -24,8 +24,8 @@ Los puntos de historia definidos en el proyecto es de 114 Puntos de historia, se
 | **Total** | 32 |
 
 ## Sprint 2
-| Historia | PH |
-|----------|----|
+| Historia |  PH  |
+|----------|:----:|
 | [HU061: Editar información del hospedaje](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/254) | 3 |
 | [HU063: Eliminar hospedaje](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/256) | 1 |
 | [HU039: Modificar tarifa de hospedaje](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/224) | 3 |
@@ -47,8 +47,8 @@ Los puntos de historia definidos en el proyecto es de 114 Puntos de historia, se
 | **Total** | 40 |
 
 ## Sprint 3
-| Historia | PH |
-|----------|----|
+| Historia |  PH  |
+|----------|:----:|
 | [HU032: Filtrar hospedajes móvil](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/217) | 3 |
 | [HU016: Filtrar hospedajes web](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/201) | 3 |
 | [HU017: Ordenar hospedajes web](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues/202) | 3 |
