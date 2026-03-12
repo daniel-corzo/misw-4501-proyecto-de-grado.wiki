@@ -145,9 +145,16 @@
 > [Plan Proyecto final 2](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Plan-proyecto-final-2)
 
 ### Plan de trabajo y tablero
-> - [Tablero Arquitectura](https://github.com/users/daniel-corzo/projects/3/views/1)
-> - [Plan de trabajo](https://github.com/users/daniel-corzo/projects/3/views/8)
-> - [HUs priorizadas](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/issues?q=is%3Aissue%20state%3Aopen%20label%3AHU%20label%3Astory)
+> - [Tablero Arquitectura](https://github.com/users/daniel-corzo/projects/3/views/7)
+> - [Follow up](https://github.com/users/daniel-corzo/projects/3/views/8)
+> - [HUs priorizadas](https://github.com/users/daniel-corzo/projects/3/views/1)
 
 ### Video con evidencias
 > [VoiceThread](https://voicethread.com/myvoice/thread/33023064)
+
+## Semana 8
+
+### Plan de trabajo y tablero
+> - [Tablero Arquitectura](https://github.com/users/daniel-corzo/projects/3/views/7)
+> - [Follow up](https://github.com/users/daniel-corzo/projects/3/views/8)
+> - [HUs priorizadas](https://github.com/users/daniel-corzo/projects/3/views/1)
