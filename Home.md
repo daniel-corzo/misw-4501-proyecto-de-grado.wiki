@@ -173,6 +173,9 @@
 
 **_Guía de usuario_**
 
+**_Estrategia de pruebas_**
+[Estrategia de pruebas semana 8](https://github.com/user-attachments/files/26009671/Estrategia.de.pruebas.semana.8.pdf)
+
 ### Lecciones aprendidas
 [Lecciones aprendidas](https://github.com/user-attachments/files/26009384/Lecciones.aprendidas.pdf)
 
