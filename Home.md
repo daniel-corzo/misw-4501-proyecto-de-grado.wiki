@@ -154,6 +154,28 @@
 
 ## Semana 8
 
+### Documento final de arquitectura
+[Documento final de arquitectura](https://github.com/user-attachments/files/26009270/Documento.final.de.arquitectura.pdf)
+
+### HUs Sprint 1
+[HUs detalladas sprint 1](https://github.com/daniel-corzo/misw-4501-proyecto-de-grado/wiki/Plan-proyecto-final-2#sprint-1)
+
+### Prototipo final
+
+**_Prototipo_**
+> - [Sistema de diseño](https://www.figma.com/design/2b5Ujgr1Tl9JVvbVIjekvR/TravelHub?node-id=46-2&t=yJN9kNjpO3tIVZJC-1)
+> - [Móvil](https://www.figma.com/design/2b5Ujgr1Tl9JVvbVIjekvR/TravelHub?node-id=0-1&t=yJN9kNjpO3tIVZJC-1)
+> - [Web usuario y hotel](https://www.figma.com/design/2b5Ujgr1Tl9JVvbVIjekvR/TravelHub?node-id=1-3&t=yJN9kNjpO3tIVZJC-1)
+> - [Flujo móvil](https://www.figma.com/proto/2b5Ujgr1Tl9JVvbVIjekvR/TravelHub?node-id=2014-2179&p=f&t=5Fyb6cB8uATsEloD-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2014%3A2179)
+> - [Flujo web](https://www.figma.com/proto/2b5Ujgr1Tl9JVvbVIjekvR/TravelHub?node-id=2084-405&p=f&t=Gv5JPtxmhFzhMQ2j-1&scaling=min-zoom&content-scaling=fixed&page-id=1%3A3&starting-point-node-id=2084%3A405)
+
+**_Documentación técnica_**
+
+**_Guía de usuario_**
+
+### Lecciones aprendidas
+[Lecciones aprendidas](https://github.com/user-attachments/files/26009384/Lecciones.aprendidas.pdf)
+
 ### Plan de trabajo y tablero
 > - [Tablero Arquitectura](https://github.com/users/daniel-corzo/projects/3/views/7)
 > - [Follow up](https://github.com/users/daniel-corzo/projects/3/views/8)
