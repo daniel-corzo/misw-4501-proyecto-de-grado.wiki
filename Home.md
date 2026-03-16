@@ -170,6 +170,7 @@
 > - [Flujo web](https://www.figma.com/proto/2b5Ujgr1Tl9JVvbVIjekvR/TravelHub?node-id=2084-405&p=f&t=Gv5JPtxmhFzhMQ2j-1&scaling=min-zoom&content-scaling=fixed&page-id=1%3A3&starting-point-node-id=2084%3A405)
 
 **_Documentación técnica y guía de usuario_**
+[Documentacion técnica y guía de usuario](https://github.com/user-attachments/files/26010512/Documentacion.tecnica.y.guia.de.usuario.pdf)
 
 **_Estrategia de pruebas_**
 
