@@ -188,3 +188,6 @@
 > - [Tablero Arquitectura](https://github.com/users/daniel-corzo/projects/3/views/7)
 > - [Follow up](https://github.com/users/daniel-corzo/projects/3/views/8)
 > - [HUs priorizadas](https://github.com/users/daniel-corzo/projects/3/views/1)
+
+### Video con evidencias
+> [VoiceThread](https://voicethread.com/myvoice/thread/33046473)
