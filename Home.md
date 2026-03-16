@@ -129,6 +129,9 @@
 </details>
 
 
+<details>
+<summary>Semana 7</summary>
+
 ## Semana 7
 
 ### Versión final del prototipo
@@ -151,6 +154,7 @@
 
 ### Video con evidencias
 > [VoiceThread](https://voicethread.com/myvoice/thread/33023064)
+</details>
 
 ## Semana 8
 
